@@ -97,6 +97,17 @@ venv\Scripts\activate.bat
 pip install -r requirements.txt
 ```
 
+Example using Linux:
+```sh
+git clone https://github.com/VarunVF/brush_converter/
+cd brush_converter/
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+> On Linux, the GUI needs tkinter, which some distros don't include with the system Python and which can't be installed with `pip`. If you get `ModuleNotFoundError: No module named 'tkinter'`, install it with your package manager, e.g. `sudo apt install python3-tk` (Debian/Ubuntu) or `sudo dnf install python3-tkinter` (Fedora).
+
 ## Running
 
 After installing the dependencies, you can run in any of the following ways.
@@ -108,6 +119,8 @@ After installing the dependencies, you can run in any of the following ways.
 pyinstaller .\brush_converter.spec
 .\dist\brush_converter.exe
 ```
+
+On Linux, the executable is `./dist/brush_converter` (no `.exe` extension).
 
 #### Spec File
 
