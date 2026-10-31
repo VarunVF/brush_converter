@@ -49,7 +49,7 @@ class SelectDirectory(ctk.CTkFrame):
         dir_path = filedialog.askdirectory(title=f"Select {self.label_name} Directory")
         if dir_path:
             self.selected_dir = dir_path
-            self.label.configure(text=f"Output {self.label_name} Directory: {self.selected_dir}")
+            self.label.configure(text=f"Selected {self.label_name} Folder: {self.selected_dir}")
 
 
 class SelectFile(ctk.CTkFrame):
